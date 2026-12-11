@@ -30,6 +30,7 @@ The notebook downloads the data automatically.
 ## Requirements
 The reported results were produced on Kaggle with Python 3.13.18, numpy 2.1.3, pandas 2.3.3, scikit-learn 1.6.1,
 xgboost 3.4.1, tensorflow 2.21.0, keras 3.13.2 and imbalanced-learn 0.14.2 (pinned in `requirements.txt`, recorded in
-`results/run_environment.json`); scipy, matplotlib and seaborn are also needed. Use these versions to reproduce the
-exact patient-grouped splits and numbers: the shuffling step of `StratifiedGroupKFold` changed in scikit-learn 1.8,
-so newer versions produce different folds with the same seed.
+`results/run_environment.json`); scipy, matplotlib and seaborn are also needed. Use the recorded package versions and random seeds to reproduce the patient-grouped splits as closely as possible.
+The shuffling step of `StratifiedGroupKFold` changed in scikit-learn 1.8, so newer versions can produce different
+folds with the same seed. Identical numerical results are not guaranteed, even with the same versions and seeds,
+because hardware and nondeterministic computations may introduce small differences.
